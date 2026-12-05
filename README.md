@@ -47,6 +47,9 @@ Power BI Desktop · Power Query · DAX · Azure Maps · Power BI Service (Public
 ## Observação sobre os dados
 Os mesmos números de pedido se repetem em anos diferentes, sempre no mesmo dia e mês. Isso indica uma **base sintética**, gerada para estudo. Numa base real, esse seria o primeiro ponto a investigar (duplicidade de pedidos).
 
+## Como usei IA neste projeto
+O projeto segue as aulas do curso de Power BI de Bruce Fonseca. Usei o **Claude (Anthropic)** como assistente de estudo para tirar dúvidas durante a construção: relembrar etapas, entender as opções de formatação e publicar na web. A montagem do relatório, as medidas e a publicação foram feitas por mim.
+
 ## Arquivos
 | Arquivo | Conteúdo |
 |---|---|
